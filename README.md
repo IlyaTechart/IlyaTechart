@@ -18,9 +18,9 @@ I specialize in full-cycle embedded software development, bridging the gap betwe
 
 ### 🚀 Interesting Projects & Experience
 
-* **[LIN_listener_STM32](https://github.com/IlyaTechart/LIN_listener_STM32)** - Bare-metal implementation for listening and managing automotive LIN bus frames. Used for custom car lighting control integration without affecting the vehicle's native logic.
 * **[ESP32-S3 DAQ Gateway](https://github.com/IlyaTechart/UPS_Project_ESP32S3)** - Firmware (ESP-IDF) for a 24-module UPS system bridging an FPGA and Host via SPI & USB. Features hardware filtering, PSRAM buffering, and pre-crash log triggers.
 * **[Buildroot Host Application](https://github.com/IlyaTechart/Luckfox_Buildroot)** - Embedded Linux app (for Luckfox SoC) that asynchronously polls 24 USB CDC virtual COM ports, parsing incoming streams and auto-converting binary crash dumps into CSV reports.
+* **[LIN_listener_STM32](https://github.com/IlyaTechart/LIN_listener_STM32)** - Bare-metal implementation for listening and managing automotive LIN bus frames. Used for custom car lighting control integration without affecting the vehicle's native logic.
 * **[autostart](https://github.com/IlyaTechart/autostart)** - Custom telemetry and remote monitoring system project.
 
 ---
