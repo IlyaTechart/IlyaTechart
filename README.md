@@ -11,7 +11,7 @@ I specialize in full-cycle embedded software development, bridging the gap betwe
 * 💼 **Currently:** Embedded Software Engineer at LLC Elton
 * 🎓 **Education:** Ph.d student in Radio Engineering at UrFU
 * 💬 **Ask me about:** Firmware architecture, STM32, ESP-IDF, Buildroot, Custom protocols
-* 📫 **How to reach me:** [ilyatechart32@gmail.com](mailto:ilyatechart32@gmail.com)
+* 📫 **How to reach me:** [wasddsaw72@gmail.com](wasddsaw72@gmail.com)
 * 🌍 **Location:** Yekaterinburg, Russia *(open to relocation)*
 
 ---
