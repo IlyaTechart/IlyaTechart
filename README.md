@@ -9,7 +9,7 @@
 I specialize in full-cycle embedded software development, bridging the gap between bare-metal microcontrollers and Embedded Linux SoC systems. I build hardware automation, DAQ systems, and custom communication protocols.
 
 * 💼 **Currently:** Embedded Software Engineer at LLC Elton
-* 🎓 **Education:** Ph.d student in Radio Engineering at UrFU
+* 🎓 **Education:** Master's degree in Radio Engineering
 * 💬 **Ask me about:** Firmware architecture, STM32, ESP-IDF, Buildroot, Custom protocols
 * 📫 **How to reach me:** [wasddsaw72@gmail.com](wasddsaw72@gmail.com)
 * 🌍 **Location:** Novi-Sad, Serbia 
